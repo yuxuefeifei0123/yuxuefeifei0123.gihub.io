@@ -1,0 +1,29 @@
+AI Creative Portfolio
+
+个人 AI 创作者作品集摘要
+
+方向:
+- AI 图像
+- AI 视频
+- 网页实验
+- 角色设计
+- 视觉实验
+- 创作过程记录
+
+常用工具:
+- Midjourney
+- Runway
+- ChatGPT
+- Figma
+- HTML/CSS
+- Prompt Design
+
+合作方向:
+- AI 视觉探索
+- 作品集网页
+- 视频封面
+- 角色概念
+- 品牌视觉方向
+
+Contact:
+hello@example.com

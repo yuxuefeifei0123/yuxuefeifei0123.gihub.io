@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>且曼's AI Portfolio | 个人 AI 作品集</title>
+    <meta name="description" content="一个暖橘色、阳光明媚的个人 AI 创作者作品集，展示 AI 图像、视频、网页实验、角色概念和创作过程。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+HK:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-reveal>
+      <a class="brand-mark" href="#top" aria-label="且曼's AI Portfolio home">
+        <img class="brand-avatar" src="assets/ig_0d16d79ca2dc3beb016a455558e0448191aa3ff005fb69696f.png" alt="" aria-hidden="true">
+        <span>且曼's AI Portfolio</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#works">作品</a>
+        <a href="#ai-images">AI 图像</a>
+        <a href="#ai-video">视频</a>
+        <a href="#web-lab">网页实验</a>
+        <a href="#process">创作过程</a>
+        <a href="#about">关于我</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="chip-button" type="button" data-open-search>搜索作品 <kbd>⌘K</kbd></button>
+        <a class="icon-button" href="#contact" aria-label="联系我">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.8A2.8 2.8 0 0 1 6.8 4h10.4A2.8 2.8 0 0 1 20 6.8v10.4a2.8 2.8 0 0 1-2.8 2.8H6.8A2.8 2.8 0 0 1 4 17.2V6.8Zm2.4.2 5.1 4.4a.8.8 0 0 0 1 0L17.6 7"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Personal AI Creative Studio</p>
+          <h1>且曼's AI Portfolio</h1>
+          <p class="hero-lede">
+            我用 AI 探索图像、视频、网页界面、角色概念和视觉实验。这里收集的是一些明亮、温暖、带一点卡通感的创作片段，也欢迎一起合作做新的项目。
+          </p>
+          <div class="hero-actions" aria-label="主要行动入口">
+            <a class="primary-button" href="#works">查看作品</a>
+            <button class="soft-button" type="button" data-filter="image">浏览图库</button>
+            <button class="soft-button" type="button" data-filter="video">观看视频</button>
+            <a class="soft-button" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="精选 AI 作品预览" data-reveal>
+          <div class="sun-orbit" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="browser-frame">
+            <div class="browser-top">
+              <span></span>
+              <span></span>
+              <span></span>
+              <strong>ai-creator.space</strong>
+            </div>
+            <div class="studio-board">
+              <article class="board-card board-card-large">
+                <span class="mini-label">Featured Work</span>
+                <strong>36</strong>
+                <p>精选 AI 图像、视频封面、网页实验和角色概念。</p>
+              </article>
+              <article class="board-card mint-card">
+                <span class="mini-label">Tools</span>
+                <strong>AI</strong>
+                <p>Midjourney / Runway / ChatGPT / Figma / Web</p>
+              </article>
+              <article class="board-card purple-card">
+                <span class="mini-label">Categories</span>
+                <div class="swatch-row" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i>
+                </div>
+                <p>图像、视频、网页、角色、实验过程。</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-rail" id="works">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Selected Works</p>
+          <h2>精选作品</h2>
+        </div>
+        <div class="data-grid category-grid">
+          <button class="metric-panel category-card" type="button" data-filter="image" data-reveal>
+            <span>01</span>
+            <h3>AI 图像</h3>
+            <p>用生成式图像探索色彩、构图、角色氛围和品牌视觉方向。</p>
+          </button>
+          <button class="metric-panel category-card" type="button" data-filter="video" data-reveal>
+            <span>02</span>
+            <h3>AI 视频</h3>
+            <p>把静态概念延展成短片、转场、动态封面和社交媒体视频。</p>
+          </button>
+          <button class="metric-panel category-card" type="button" data-filter="web" data-reveal>
+            <span>03</span>
+            <h3>网页实验</h3>
+            <p>将提示词、界面设计和前端实现组合成真实可浏览页面。</p>
+          </button>
+        </div>
+      </section>
+
+      <section class="media-section" id="ai-images">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Gallery</p>
+          <h2>作品分类</h2>
+        </div>
+        <div class="filter-row" data-reveal aria-label="作品筛选">
+          <button class="filter-pill is-active" type="button" data-filter="all">全部</button>
+          <button class="filter-pill" type="button" data-filter="image">AI 图像</button>
+          <button class="filter-pill" type="button" data-filter="video">AI 视频</button>
+          <button class="filter-pill" type="button" data-filter="web">网页实验</button>
+          <button class="filter-pill" type="button" data-filter="character">角色设计</button>
+          <button class="filter-pill" type="button" data-filter="experiment">视觉实验</button>
+        </div>
+        <div class="media-grid">
+          <article class="media-card tall" data-kind="image" data-reveal>
+            <div class="card-art art-one"></div>
+            <span>AI 图像 · 2026 · Midjourney</span>
+            <h3>Sunny Room Character</h3>
+            <p>暖调角色场景，强调阳光、贴纸感和可爱的生活细节。</p>
+          </article>
+          <article class="media-card" data-kind="video" data-reveal id="ai-video">
+            <div class="card-art art-two"></div>
+            <span>AI 视频 · 2026 · Runway</span>
+            <h3>Orange Motion Loop</h3>
+            <p>为作品封面制作 8 秒轻动效，让图像有呼吸感。</p>
+          </article>
+          <article class="media-card" data-kind="web" data-reveal id="web-lab">
+            <div class="card-art art-three"></div>
+            <span>网页生成 · 2026 · HTML/CSS</span>
+            <h3>Creative Landing Lab</h3>
+            <p>把视觉提示词转化为响应式网页界面和组件系统。</p>
+          </article>
+          <article class="media-card wide" data-kind="character" data-reveal>
+            <div class="card-art art-four"></div>
+            <span>角色设计 · 2026 · AI + Figma</span>
+            <h3>Friendly Studio Avatars</h3>
+            <p>为个人工作室设定角色、表情、服装和社交媒体视觉。</p>
+          </article>
+          <article class="media-card" data-kind="experiment" data-reveal>
+            <div class="card-art art-five"></div>
+            <span>视觉实验 · 2026 · Prompt Study</span>
+            <h3>Warm Color Tests</h3>
+            <p>测试暖橘、薄荷绿、天空蓝和浅紫之间的视觉平衡。</p>
+          </article>
+          <article class="media-card" data-kind="image" data-reveal>
+            <div class="card-art art-six"></div>
+            <span>品牌概念 · 2026 · AI Image</span>
+            <h3>Soft Brand Poster</h3>
+            <p>为轻量品牌概念生成海报、封面和社交传播素材。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="components-section" id="process">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Creative Process</p>
+          <h2>创作过程</h2>
+        </div>
+        <div class="component-showcase">
+          <article class="feature-panel" data-reveal>
+            <div class="feature-icon">01</div>
+            <h3>方向整理</h3>
+            <p>先把主题、情绪、配色、镜头和参考关键词拆清楚，让 AI 生成有明确边界。</p>
+          </article>
+          <article class="feature-panel" data-reveal>
+            <div class="feature-icon">02</div>
+            <h3>生成与筛选</h3>
+            <p>快速生成多组图像或视频方向，筛掉空泛结果，留下可继续打磨的视觉核心。</p>
+          </article>
+          <article class="feature-panel" data-reveal>
+            <div class="feature-icon">03</div>
+            <h3>设计落地</h3>
+            <p>在 Figma 或前端中整理成作品卡片、网页界面、动效片段和可交付素材。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="palette-section" id="about">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">About Me</p>
+          <h2>关于我</h2>
+        </div>
+        <div class="about-panel" data-reveal>
+          <div>
+            <p class="about-kicker">AI creator / visual explorer / web maker</p>
+            <h3>我关注 AI 如何帮助个人创作者更快地表达视觉想法。</h3>
+          </div>
+          <p>
+            我的作品方向包括 AI 图像、短视频概念、网页设计、角色设定和品牌视觉实验。喜欢明亮、有温度、可爱的视觉，但也重视信息层级、可读性和真实可上线的页面体验。
+          </p>
+          <div class="tool-tags" aria-label="常用工具">
+            <span>Midjourney</span>
+            <span>Runway</span>
+            <span>ChatGPT</span>
+            <span>Figma</span>
+            <span>HTML/CSS</span>
+            <span>Prompt Design</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-card" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2>联系合作</h2>
+          <p>如果你需要 AI 视觉探索、作品集网页、视频封面、角色概念或品牌视觉方向，可以从这里开始聊。</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="mailto:hello@example.com">联系我</a>
+            <a class="soft-button" href="portfolio-summary.txt" download>下载作品集</a>
+            <button class="soft-button" type="button" data-open-search>搜索作品 ⌘K</button>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:hello@example.com">hello@example.com</a>
+            <a href="#">Instagram</a>
+            <a href="#">Behance</a>
+            <a href="#">小红书</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="search-modal" hidden>
+      <div class="search-panel" role="dialog" aria-modal="true" aria-label="搜索作品">
+        <div class="search-input-wrap">
+          <span>⌘K</span>
+          <input type="search" placeholder="搜索 AI 图像、视频、网页实验、角色设计..." autofocus>
+          <button type="button" data-close-search>关闭</button>
+        </div>
+        <div class="quick-links">
+          <a href="#works">精选作品</a>
+          <a href="#ai-images">AI 图像</a>
+          <a href="#ai-video">AI 视频</a>
+          <a href="#web-lab">网页实验</a>
+          <a href="#process">创作过程</a>
+          <a href="#about">关于我</a>
+          <a href="#contact">联系合作</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
